@@ -17445,3 +17445,12 @@ measured_at,lake,kind,value,unit,fetched_at
 08.12.2026 05:45,iller-sonthofen,temp,1.6,°C,2026-12-08T04:55:18+00:00
 08.12.2026 05:45,iller-sonthofen,level,51.0,cm,2026-12-08T04:55:18+00:00
 08.12.2026 05:45,iller-sonthofen,discharge,5.47,m³/s,2026-12-08T04:55:18+00:00
+08.12.2026 17:00,grosser-alpsee,level,724.8,m ü. NN,2026-12-08T16:16:56+00:00
+08.12.2026 17:00,hopfensee,level,783.77,m ü. NN,2026-12-08T16:16:56+00:00
+08.12.2026 15:15,weissensee,level,787.29,m ü. NN,2026-12-08T16:16:56+00:00
+08.12.2026 17:00,iller-kempten,temp,3.3,°C,2026-12-08T16:16:56+00:00
+08.12.2026 17:00,iller-kempten,level,92.0,cm,2026-12-08T16:16:56+00:00
+08.12.2026 17:00,iller-kempten,discharge,14.5,m³/s,2026-12-08T16:16:56+00:00
+08.12.2026 17:00,iller-sonthofen,temp,3.2,°C,2026-12-08T16:16:56+00:00
+08.12.2026 17:00,iller-sonthofen,level,52.0,cm,2026-12-08T16:16:56+00:00
+08.12.2026 17:00,iller-sonthofen,discharge,5.76,m³/s,2026-12-08T16:16:56+00:00
