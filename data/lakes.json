@@ -1,51 +1,51 @@
 {
-  "fetched_at": "2026-12-18T06:17:08+00:00",
+  "fetched_at": "2026-12-18T13:11:14+00:00",
   "source": "GKD Bayern (gkd.bayern.de)",
   "license": "CC BY 4.0 — Datenquelle: Bayerisches Landesamt für Umwelt, www.lfu.bayern.de",
   "lakes": {
     "forggensee": {
       "level": {
-        "value": 777.33,
+        "value": 777.34,
         "unit": "m ü. NN",
-        "measured_at": "18.12.2026 07:00"
+        "measured_at": "18.12.2026 14:00"
       }
     },
     "bodensee": {
       "temp": {
-        "value": 6.3,
+        "value": 6.5,
         "unit": "°C",
-        "measured_at": "18.12.2026 07:00"
+        "measured_at": "18.12.2026 14:00"
       },
       "level": {
-        "value": 394.67,
+        "value": 394.68,
         "unit": "m ü. NN",
-        "measured_at": "18.12.2026 07:00"
+        "measured_at": "18.12.2026 14:00"
       }
     },
     "rottachsee": {
       "temp": {
-        "value": 3.1,
+        "value": 3.2,
         "unit": "°C",
-        "measured_at": "18.12.2026 07:00"
+        "measured_at": "18.12.2026 14:00"
       },
       "level": {
         "value": 844.81,
         "unit": "m ü. NN",
-        "measured_at": "18.12.2026 07:00"
+        "measured_at": "18.12.2026 14:00"
       }
     },
     "gruentensee": {
       "level": {
         "value": 876.07,
         "unit": "m ü. NN",
-        "measured_at": "18.12.2026 07:00"
+        "measured_at": "18.12.2026 14:00"
       }
     },
     "grosser-alpsee": {
       "level": {
-        "value": 724.84,
+        "value": 724.83,
         "unit": "m ü. NN",
-        "measured_at": "18.12.2026 07:00"
+        "measured_at": "18.12.2026 14:00"
       }
     },
     "bannwaldsee": {
@@ -59,7 +59,7 @@
       "level": {
         "value": 783.76,
         "unit": "m ü. NN",
-        "measured_at": "18.12.2026 07:00"
+        "measured_at": "18.12.2026 14:00"
       }
     },
     "weissensee": {
@@ -80,36 +80,36 @@
   "rivers": {
     "iller-kempten": {
       "temp": {
-        "value": 5.3,
+        "value": 5.4,
         "unit": "°C",
-        "measured_at": "18.12.2026 07:00"
+        "measured_at": "18.12.2026 14:00"
       },
       "level": {
         "value": 118.0,
         "unit": "cm",
-        "measured_at": "18.12.2026 07:00"
+        "measured_at": "18.12.2026 14:00"
       },
       "discharge": {
         "value": 29.1,
         "unit": "m³/s",
-        "measured_at": "18.12.2026 07:00"
+        "measured_at": "18.12.2026 14:00"
       }
     },
     "iller-sonthofen": {
       "temp": {
-        "value": 4.9,
+        "value": 6.1,
         "unit": "°C",
-        "measured_at": "18.12.2026 07:00"
+        "measured_at": "18.12.2026 14:00"
       },
       "level": {
         "value": 69.0,
         "unit": "cm",
-        "measured_at": "18.12.2026 07:15"
+        "measured_at": "18.12.2026 14:00"
       },
       "discharge": {
         "value": 11.9,
         "unit": "m³/s",
-        "measured_at": "18.12.2026 07:15"
+        "measured_at": "18.12.2026 14:00"
       }
     }
   }
